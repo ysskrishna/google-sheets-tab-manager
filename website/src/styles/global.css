@@ -718,3 +718,12 @@ ul {
 .changelog-fallback {
   color: #b3261e;
 }
+
+/* Access box (homepage) */
+.access-box {
+  margin-bottom: 1.75rem;
+}
+.access-box h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.15rem;
+}
