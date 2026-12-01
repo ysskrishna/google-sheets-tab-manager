@@ -424,6 +424,14 @@ ul {
   margin: 0 0 0.65rem;
 }
 
+.how-to-hide {
+  margin-top: 2.75rem;
+}
+.how-to-hide h2 {
+  font-size: 1.15rem;
+  margin: 0 0 0.65rem;
+}
+
 .screenshots {
   margin-top: 2.75rem;
 }
