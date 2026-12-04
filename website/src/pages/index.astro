@@ -14,7 +14,7 @@ const ldJson = {
       name: 'Sheets Tab Manager',
       url: `${site}/`,
       description:
-        'Google Sheets add-on for managing multiple tabs at once: bulk delete, hide, rename, color, sort, and search sheet tabs.',
+        'Google Sheets add-on for managing multiple tabs at once: bulk delete, hide, rename, color, sort, search, and combine sheet tabs.',
       publisher: { '@id': `${site}/#author` },
       inLanguage: 'en',
     },
@@ -25,7 +25,7 @@ const ldJson = {
       operatingSystem: 'Web',
       url: `${site}/`,
       description:
-        'Google Sheets add-on for managing multiple tabs at once: bulk delete, hide, unhide, rename, color, sort, and search sheet tabs.',
+        'Google Sheets add-on for managing multiple tabs at once: bulk delete, hide, unhide, rename, color, sort, search, and combine sheet tabs.',
       offers: {
         '@type': 'Offer',
         price: '0',
@@ -45,7 +45,7 @@ const ldJson = {
 
 <BaseLayout
   title="Sheets Tab Manager"
-  description="Google Sheets add-on to manage multiple tabs at once: bulk delete, hide, unhide, rename, color, sort, and search sheet tabs."
+  description="Google Sheets add-on to manage multiple tabs at once: bulk delete, hide, unhide, rename, color, sort, search, and combine sheet tabs."
   canonical={`${site}/`}
   navKey="home"
   mainClass="site-main--home"
@@ -86,6 +86,7 @@ const ldJson = {
     <li><strong>Bulk color tabs</strong> - apply tab color to multiple tabs</li>
     <li><strong>Sort tabs</strong> - reorder tabs A-Z or Z-A</li>
     <li><strong>Tab search/filter</strong> - search bar to find tabs</li>
+    <li><strong>Combine tabs into one</strong> - stack the rows of selected tabs into a new tab, as copied values or as a live formula that picks up new rows (tabs added later need another Combine)</li>
   </ul>
 
   <section class="how-to-sort" aria-labelledby="how-to-sort-heading">
@@ -104,6 +105,12 @@ const ldJson = {
     <h2 id="how-to-hide-heading">How to hide or unhide multiple sheets (tabs) at once in Google Sheets</h2>
     <p>Sheets Tab Manager lists every tab, including hidden ones, so you can hide or unhide many tabs in one step.</p>
     <p><a href={`${siteBasePath}how-to/hide-unhide-multiple-sheets.html`}>Read the full steps to hide or unhide multiple sheets</a></p>
+  </section>
+
+  <section class="how-to-combine" aria-labelledby="how-to-combine-heading">
+    <h2 id="how-to-combine-heading">How to combine multiple tabs into one in Google Sheets</h2>
+    <p>Select several tabs in Sheets Tab Manager and stack their rows into one new tab, either as copied values or as a live formula.</p>
+    <p><a href={`${siteBasePath}how-to/combine-tabs-into-one.html`}>Read the full steps to combine tabs into one</a></p>
   </section>
 
   <section class="screenshots" aria-label="Screenshots">
