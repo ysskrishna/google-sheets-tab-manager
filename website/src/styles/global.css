@@ -756,3 +756,19 @@ ul {
   margin: 0 0 0.5rem;
   font-size: 1.15rem;
 }
+
+.how-to-figure {
+  margin: 1.5rem 0;
+  max-width: 22rem;
+}
+
+.how-to-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.how-to-figure figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+}

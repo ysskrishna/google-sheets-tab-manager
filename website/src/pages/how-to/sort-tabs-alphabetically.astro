@@ -1,0 +1,97 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import InstallLink from '../../components/InstallLink.astro';
+import { siteBasePath } from '../../paths';
+import { marketplaceUrl } from '../../links';
+
+const site = 'https://ysskrishna.github.io/google-sheets-tab-manager';
+const pageUrl = `${site}/how-to/sort-tabs-alphabetically.html`;
+const screenshotUrl = `${site}/assets/store_screenshots/main.png`;
+
+const ldJson = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': `${site}/#website`,
+      name: 'Sheets Tab Manager',
+      url: `${site}/`,
+    },
+    {
+      '@type': 'HowTo',
+      '@id': `${pageUrl}#howto`,
+      name: 'How to sort tabs alphabetically in Google Sheets',
+      description:
+        'Sort every sheet tab in a Google Sheets file A to Z or Z to A in one step with the Sheets Tab Manager add-on.',
+      url: pageUrl,
+      inLanguage: 'en',
+      tool: {
+        '@type': 'HowToTool',
+        name: 'Sheets Tab Manager add-on for Google Sheets',
+        url: marketplaceUrl,
+      },
+      step: [
+        {
+          '@type': 'HowToStep',
+          position: 1,
+          name: 'Open the sidebar',
+          text: 'Open the sheet, then choose Extensions > Sheets Tab Manager > Open Manager.',
+        },
+        {
+          '@type': 'HowToStep',
+          position: 2,
+          name: 'Click Sort',
+          text: 'In the sidebar toolbar, click Sort. No tabs need to be selected, because the sort applies to every tab.',
+        },
+        {
+          '@type': 'HowToStep',
+          position: 3,
+          name: 'Choose the order',
+          text: 'In the Sort Tabs dialog, choose A → Z (Ascending) or Z → A (Descending).',
+        },
+      ],
+    },
+  ],
+};
+---
+
+<BaseLayout
+  title="How to sort tabs alphabetically in Google Sheets | Sheets Tab Manager"
+  description="Google Sheets has no built-in way to sort sheet tabs A to Z. Sort every tab alphabetically in one click with the free Sheets Tab Manager add-on."
+  canonical={pageUrl}
+  navKey="how-to-sort-tabs-alphabetically"
+  mainClass="site-main--inner"
+  ogTitle="How to sort tabs alphabetically in Google Sheets"
+  ogDescription="Sort every sheet tab A to Z or Z to A in one click with a free Google Sheets add-on."
+  ogUrl={pageUrl}
+  ogImage={screenshotUrl}
+  twitterCard="summary_large_image"
+  twitterImage={screenshotUrl}
+  ldJson={ldJson}
+>
+  <h1 class="page-title">How to sort tabs alphabetically in Google Sheets</h1>
+
+  <p>Google Sheets has no built-in way to sort tabs, so use Sheets Tab Manager to reorder all of them A-Z or Z-A.</p>
+
+  <h2>Steps</h2>
+  <ol>
+    <li>Open the sheet, then choose <strong>Extensions</strong> &gt; <strong>Sheets Tab Manager</strong> &gt; <strong>Open Manager</strong>.</li>
+    <li>In the sidebar toolbar, click <strong>Sort</strong>. No tabs need to be selected, because the sort applies to every tab.</li>
+    <li>In the <strong>Sort Tabs</strong> dialog, choose <strong>A → Z (Ascending)</strong> or <strong>Z → A (Descending)</strong>.</li>
+  </ol>
+
+  <InstallLink />
+
+  <figure class="how-to-figure">
+    <img
+      src={`${siteBasePath}assets/store_screenshots/5.png`}
+      alt="Sheets Tab Manager sidebar with the Sort Tabs dialog offering A → Z (Ascending) and Z → A (Descending)"
+      width="1080"
+      height="1920"
+      loading="lazy"
+    />
+    <figcaption>The Sort Tabs dialog in the Sheets Tab Manager sidebar.</figcaption>
+  </figure>
+
+  <p>See the <a href={siteBasePath}>Sheets Tab Manager home page</a> for all features.</p>
+</BaseLayout>

@@ -1,0 +1,100 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import InstallLink from '../../components/InstallLink.astro';
+import { siteBasePath } from '../../paths';
+import { marketplaceUrl } from '../../links';
+
+const site = 'https://ysskrishna.github.io/google-sheets-tab-manager';
+const pageUrl = `${site}/how-to/delete-multiple-sheets.html`;
+const screenshotUrl = `${site}/assets/store_screenshots/main.png`;
+
+const ldJson = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': `${site}/#website`,
+      name: 'Sheets Tab Manager',
+      url: `${site}/`,
+    },
+    {
+      '@type': 'HowTo',
+      '@id': `${pageUrl}#howto`,
+      name: 'How to delete multiple sheets (tabs) at once in Google Sheets',
+      description:
+        'Select several sheet tabs and delete them in one step with the Sheets Tab Manager add-on, instead of right-clicking each tab.',
+      url: pageUrl,
+      inLanguage: 'en',
+      tool: {
+        '@type': 'HowToTool',
+        name: 'Sheets Tab Manager add-on for Google Sheets',
+        url: marketplaceUrl,
+      },
+      step: [
+        {
+          '@type': 'HowToStep',
+          position: 1,
+          name: 'Open the sidebar',
+          text: 'Open the sheet, then choose Extensions > Sheets Tab Manager > Open Manager.',
+        },
+        {
+          '@type': 'HowToStep',
+          position: 2,
+          name: 'Select the tabs',
+          text: 'Select the tabs you want to remove.',
+        },
+        {
+          '@type': 'HowToStep',
+          position: 3,
+          name: 'Delete and confirm',
+          text: 'Click Delete in the sidebar toolbar, then click Delete in the confirmation dialog.',
+        },
+      ],
+    },
+  ],
+};
+---
+
+<BaseLayout
+  title="How to delete multiple sheets (tabs) at once in Google Sheets | Sheets Tab Manager"
+  description="Delete many sheet tabs at once in Google Sheets instead of one at a time, including hidden tabs, with the Sheets Tab Manager add-on."
+  canonical={pageUrl}
+  navKey="how-to-delete-multiple-sheets"
+  mainClass="site-main--inner"
+  ogTitle="How to delete multiple sheets (tabs) at once in Google Sheets"
+  ogDescription="Select several sheet tabs and delete them in one step with a free Google Sheets add-on."
+  ogUrl={pageUrl}
+  ogImage={screenshotUrl}
+  twitterCard="summary_large_image"
+  twitterImage={screenshotUrl}
+  ldJson={ldJson}
+>
+  <h1 class="page-title">How to delete multiple sheets (tabs) at once in Google Sheets</h1>
+
+  <p>
+    Instead of right-clicking each tab, select several tabs in Sheets Tab Manager and delete them in one step. The
+    add-on will not delete every tab, so at least one tab must remain.
+  </p>
+
+  <h2>Steps</h2>
+  <ol>
+    <li>Open the sheet, then choose <strong>Extensions</strong> &gt; <strong>Sheets Tab Manager</strong> &gt; <strong>Open Manager</strong>.</li>
+    <li>Select the tabs you want to remove.</li>
+    <li>Click <strong>Delete</strong> in the sidebar toolbar, then click <strong>Delete</strong> in the confirmation dialog.</li>
+  </ol>
+
+  <InstallLink />
+
+  <figure class="how-to-figure">
+    <img
+      src={`${siteBasePath}assets/store_screenshots/2.png`}
+      alt="Sheets Tab Manager sidebar with two tabs selected and the Delete 2 tabs? confirmation dialog"
+      width="1080"
+      height="1920"
+      loading="lazy"
+    />
+    <figcaption>The delete confirmation in the Sheets Tab Manager sidebar.</figcaption>
+  </figure>
+
+  <p>See the <a href={siteBasePath}>Sheets Tab Manager home page</a> for all features.</p>
+</BaseLayout>
