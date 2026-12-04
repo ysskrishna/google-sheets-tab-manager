@@ -91,6 +91,23 @@ const workspaceAddOnsUrl =
   </div>
 </header>
 
+<script is:inline>
+  // The nav can wrap onto a second line at some widths, which CSS cannot detect.
+  // Set --header-offset from the header's real height so anchored headings clear it.
+  (function () {
+    var header = document.getElementById('site-header');
+    if (!header) return;
+    function syncHeaderOffset() {
+      document.documentElement.style.setProperty(
+        '--header-offset',
+        header.getBoundingClientRect().height + 'px'
+      );
+    }
+    syncHeaderOffset();
+    if ('ResizeObserver' in window) new ResizeObserver(syncHeaderOffset).observe(header);
+  })();
+</script>
+
 <script>
   const MQ = '(max-width: 42rem)';
 

@@ -7,7 +7,8 @@
   --link: #0b57d0;
   --link-hover: #0842a0;
   --header-h: 3.5rem;
-  /* Rendered height of the sticky header (bar + safe-area inset + 1px border); anchors scroll below it. */
+  /* Rendered height of the sticky header (bar + safe-area inset + 1px border); anchors scroll below it.
+     SiteHeader replaces it with the measured height, which also covers the wrapped nav. */
   --header-offset: calc(var(--header-h) + env(safe-area-inset-top, 0px) + 1px);
   --max-wide: 60rem;
   --radius: 8px;
