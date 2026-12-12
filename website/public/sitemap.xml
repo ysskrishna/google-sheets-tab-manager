@@ -6,7 +6,7 @@
   </url>
   <url>
     <loc>https://ysskrishna.github.io/google-sheets-tab-manager/changelog.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://ysskrishna.github.io/google-sheets-tab-manager/terms.html</loc>
@@ -35,5 +35,9 @@
   <url>
     <loc>https://ysskrishna.github.io/google-sheets-tab-manager/how-to/combine-tabs-into-one.html</loc>
     <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://ysskrishna.github.io/google-sheets-tab-manager/how-to/protect-multiple-sheets.html</loc>
+    <lastmod>2026-12-12</lastmod>
   </url>
 </urlset>
