@@ -6,6 +6,13 @@ The same content is shown on the [Changelog page](https://ysskrishna.github.io/g
 
 ## Version 17 - 2026-12-12
 
+### Fixed
+
+- Tab names with special characters show exactly as typed in the sidebar.
+- The tab list loads faster on sheets with protected tabs.
+
+## Version 16 - 2026-12-05
+
 ### Added
 
 - **Protect tabs in bulk** - select tabs and click **Protect** to protect them all at once. Protected tabs show a **Protected** badge in the sidebar.
