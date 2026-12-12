@@ -1,0 +1,140 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import InstallLink from '../../components/InstallLink.astro';
+import { siteBasePath } from '../../paths';
+import { marketplaceUrl } from '../../links';
+
+const site = 'https://ysskrishna.github.io/google-sheets-tab-manager';
+const pageUrl = `${site}/how-to/protect-multiple-sheets.html`;
+const screenshotUrl = `${site}/assets/store_screenshots/main.png`;
+
+const ldJson = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': `${site}/#website`,
+      name: 'Sheets Tab Manager',
+      url: `${site}/`,
+    },
+    {
+      '@type': 'HowTo',
+      '@id': `${pageUrl}#howto`,
+      name: 'How to protect multiple sheets (tabs) at once in Google Sheets',
+      description:
+        'Protect or unprotect several sheet tabs in one step with the Sheets Tab Manager add-on, with a warning or for chosen editors.',
+      url: pageUrl,
+      inLanguage: 'en',
+      tool: {
+        '@type': 'HowToTool',
+        name: 'Sheets Tab Manager add-on for Google Sheets',
+        url: marketplaceUrl,
+      },
+      step: [
+        {
+          '@type': 'HowToStep',
+          position: 1,
+          name: 'Open the sidebar',
+          text: 'Open the sheet, then choose Extensions > Sheets Tab Manager > Open Manager.',
+        },
+        {
+          '@type': 'HowToStep',
+          position: 2,
+          name: 'Select the tabs',
+          text: 'Select the tabs you want to protect, then click Protect in the sidebar toolbar.',
+        },
+        {
+          '@type': 'HowToStep',
+          position: 3,
+          name: 'Choose who can edit',
+          text: 'Choose Show a warning before edits, or Only these people can edit and enter their emails separated by commas.',
+        },
+        {
+          '@type': 'HowToStep',
+          position: 4,
+          name: 'Set the options',
+          text: 'Optionally fill in Leave these ranges editable, and tick Replace existing protection to change tabs that are already protected.',
+        },
+        {
+          '@type': 'HowToStep',
+          position: 5,
+          name: 'Protect',
+          text: 'Click Protect. The tabs now show a Protected badge in the sidebar.',
+        },
+      ],
+    },
+  ],
+};
+---
+
+<BaseLayout
+  title="How to protect multiple sheets (tabs) at once in Google Sheets | Sheets Tab Manager"
+  description="Protect or unprotect many sheet tabs at once in Google Sheets, with a warning or for chosen editors, using the Sheets Tab Manager add-on."
+  canonical={pageUrl}
+  navKey="how-to-protect-multiple-sheets"
+  mainClass="site-main--inner"
+  ogTitle="How to protect multiple sheets (tabs) at once in Google Sheets"
+  ogDescription="Protect or unprotect several sheet tabs in one step with a free Google Sheets add-on."
+  ogUrl={pageUrl}
+  ogImage={screenshotUrl}
+  twitterCard="summary_large_image"
+  twitterImage={screenshotUrl}
+  ldJson={ldJson}
+>
+  <h1 class="page-title">How to protect multiple sheets (tabs) at once in Google Sheets</h1>
+
+  <p>
+    Google Sheets protects one tab at a time. Select several tabs in Sheets Tab Manager and protect them, or remove
+    their protection, in one step.
+  </p>
+
+  <h2>Steps</h2>
+  <ol>
+    <li>Open the sheet, then choose <strong>Extensions</strong> &gt; <strong>Sheets Tab Manager</strong> &gt; <strong>Open Manager</strong>.</li>
+    <li>Select the tabs you want to protect, then click <strong>Protect</strong> in the sidebar toolbar.</li>
+    <li>
+      Choose <strong>Show a warning before edits</strong>, or <strong>Only these people can edit</strong> and enter
+      their emails, separated by commas.
+    </li>
+    <li>
+      Optionally fill in <strong>Leave these ranges editable</strong>, for example <code>B2:D20, F:F</code>, and tick
+      <strong>Replace existing protection</strong> to change tabs that are already protected.
+    </li>
+    <li>Click <strong>Protect</strong>. The tabs now show a <strong>Protected</strong> badge in the sidebar.</li>
+  </ol>
+
+  <h2>Warning or chosen editors?</h2>
+  <ul>
+    <li>
+      <strong>Show a warning before edits</strong> stops accidental edits. Anyone who can edit the sheet sees a
+      warning and can still confirm and edit.
+    </li>
+    <li>
+      <strong>Only these people can edit</strong> limits editing to the people you list. You stay an editor, and the
+      spreadsheet owner always can edit.
+    </li>
+  </ul>
+
+  <h2>Leave some ranges editable</h2>
+  <p>
+    Use <strong>Leave these ranges editable</strong> to keep input cells open on every protected tab, for example
+    <code>B2:D20, F:F</code>. Use <code>A:A</code> for a whole column. The field is optional.
+  </p>
+
+  <h2>Tabs that are already protected</h2>
+  <p>
+    The dialog marks tabs that are <em>already protected</em>. With <strong>Replace existing protection</strong> off,
+    those tabs are skipped. Tick it to replace their protection with the new settings. Tabs protected by someone else
+    are skipped either way.
+  </p>
+
+  <h2>Remove protection from many tabs</h2>
+  <p>
+    Select the protected tabs, click <strong>Protect</strong>, then click <strong>Remove protection</strong> in the
+    dialog. Tabs that are not protected are skipped. Protected ranges inside a tab are left alone.
+  </p>
+
+  <InstallLink />
+
+  <p>See the <a href={siteBasePath}>Sheets Tab Manager home page</a> for all features.</p>
+</BaseLayout>
