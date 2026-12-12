@@ -4,6 +4,17 @@ All notable changes to **Sheets Tab Manager** are documented in this file.
 
 The same content is shown on the [Changelog page](https://ysskrishna.github.io/google-sheets-tab-manager/changelog.html) (GitHub Pages), loaded from this file in the default branch.
 
+## Version 17 - 2026-12-12
+
+### Added
+
+- **Protect tabs in bulk** - select tabs and click **Protect** to protect them all at once. Protected tabs show a **Protected** badge in the sidebar.
+  - **Show a warning before edits** stops accidental edits. Anyone can still confirm and edit.
+  - **Only these people can edit** limits editing to the emails you enter. You stay an editor and the owner always can.
+  - **Leave these ranges editable** (optional) keeps ranges such as `B2:D20, F:F` open on every protected tab.
+  - **Replace existing protection** changes tabs that are already protected. When it is off, those tabs are skipped.
+  - **Remove protection** removes the tab protection from the selected tabs. Protected ranges inside a tab are left alone.
+
 ## Version 15 - 2026-12-05
 
 ### Added

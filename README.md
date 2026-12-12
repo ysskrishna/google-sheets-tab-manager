@@ -13,6 +13,7 @@ Google Sheets add-on for managing multiple tabs at once - delete, hide, rename, 
 - **Sort tabs** - reorder tabs A-Z or Z-A
 - **Tab search/filter** - search bar to find tabs
 - **Combine tabs into one** - stack the rows of selected tabs into a new tab, as copied values or as a live formula ([how-to](https://ysskrishna.github.io/google-sheets-tab-manager/how-to/combine-tabs-into-one.html))
+- **Protect tabs in bulk** - protect selected tabs with a warning or for chosen editors, or remove their protection ([how-to](https://ysskrishna.github.io/google-sheets-tab-manager/how-to/protect-multiple-sheets.html))
 
 ## Screenshots
 
